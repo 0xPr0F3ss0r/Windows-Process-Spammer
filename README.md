@@ -1,5 +1,5 @@
 # Windows-Process-Spammer
-## my first simple malwares for pc
+## my first simple malwares for windows
 ## 📌 Overview
 **Windows-Process-Spammer** is a proof-of-concept program for Windows that demonstrates how to create multiple processes using the Windows API (`CreateProcessA`) in a rapid loop.  
 This can be used for educational purposes to understand process creation, memory allocation in remote processes, and basic multithreading with WinAPI.
